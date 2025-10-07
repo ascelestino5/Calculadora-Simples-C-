@@ -1,0 +1,10 @@
+C:\Users\anderson.scelestino\Desktop\source\calculadoraSimples\bin\Debug\calculadoraSimples.exe.config
+C:\Users\anderson.scelestino\Desktop\source\calculadoraSimples\bin\Debug\calculadoraSimples.exe
+C:\Users\anderson.scelestino\Desktop\source\calculadoraSimples\bin\Debug\calculadoraSimples.pdb
+C:\Users\anderson.scelestino\Desktop\source\calculadoraSimples\obj\Debug\calculadoraSimples.csproj.AssemblyReference.cache
+C:\Users\anderson.scelestino\Desktop\source\calculadoraSimples\obj\Debug\calculadoraSimples.frmCalculadora.resources
+C:\Users\anderson.scelestino\Desktop\source\calculadoraSimples\obj\Debug\calculadoraSimples.Properties.Resources.resources
+C:\Users\anderson.scelestino\Desktop\source\calculadoraSimples\obj\Debug\calculadoraSimples.csproj.GenerateResource.cache
+C:\Users\anderson.scelestino\Desktop\source\calculadoraSimples\obj\Debug\calculadoraSimples.csproj.CoreCompileInputs.cache
+C:\Users\anderson.scelestino\Desktop\source\calculadoraSimples\obj\Debug\calculadoraSimples.exe
+C:\Users\anderson.scelestino\Desktop\source\calculadoraSimples\obj\Debug\calculadoraSimples.pdb
